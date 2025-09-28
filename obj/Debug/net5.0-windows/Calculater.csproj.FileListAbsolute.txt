@@ -1,0 +1,57 @@
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.exe
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.deps.json
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.json
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.dev.json
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.dll
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\ref\Calculater.dll
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\bin\Debug\net5.0-windows\Calculater.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.Form1.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.dll
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\ref\Calculater.dll
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.AssemblyReference.cache
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.exe
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.deps.json
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.json
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.dev.json
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.dll
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\ref\Calculater.dll
+G:\Projects\Visual Studio projects\Calculater\bin\Debug\net5.0-windows\Calculater.pdb
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.AssemblyReference.cache
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.Form1.resources
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.Properties.Resources.resources
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.GenerateResource.cache
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.GeneratedMSBuildEditorConfig.editorconfig
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfoInputs.cache
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfo.cs
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.CoreCompileInputs.cache
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.dll
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\ref\Calculater.dll
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.pdb
+G:\Projects\Visual Studio projects\Calculater\obj\Debug\net5.0-windows\Calculater.genruntimeconfig.cache
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.exe
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.deps.json
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.json
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.runtimeconfig.dev.json
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.dll
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\ref\Calculater.dll
+F:\Projects\C#\Calculater\bin\Debug\net5.0-windows\Calculater.pdb
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.AssemblyReference.cache
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.Form1.resources
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.Properties.Resources.resources
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.GenerateResource.cache
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfoInputs.cache
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.AssemblyInfo.cs
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.csproj.CoreCompileInputs.cache
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.dll
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\ref\Calculater.dll
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.pdb
+F:\Projects\C#\Calculater\obj\Debug\net5.0-windows\Calculater.genruntimeconfig.cache
